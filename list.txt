@@ -37,6 +37,7 @@
 ||angela-merkel.de
 ||angola.org
 ||anthropic.com
+||anthropic.auth0.com
 ||apartmentratings.com
 ||apartments.com
 ||arena.taipei
@@ -58,6 +59,9 @@
 ||ciciai.com
 ||cici.com
 ||claude.ai
+||claude.app
+||claudeusercontent.com
+||claudemcpcontent.com
 ||clearsurance.com
 ||cnbeta.com.tw
 ||counter.social
@@ -299,6 +303,7 @@
 ||r-pool.net
 ||w-pool.com
 !----------------------IDN----------------------
+||xn--tiq30f9x7a5ym3tz.com
 ||xn--kcrv3utim32hx9f6qe.com
 ||xn--1jqvh729avzfcy2d8ummib.com
 ||xn--9iqy04a7fi01l.com
@@ -1207,6 +1212,8 @@ iipdigital.usembassy.gov
 ||yahoo.com.hk
 ||yahoo.com
 !------------------Numerics---------------------
+||51papaya.com
+||123av.org
 ||7x24hrs.com
 ||123av.me
 ||123av.com
@@ -1283,6 +1290,7 @@ iipdigital.usembassy.gov
 ||9bis.net
 ||9news.com.au
 !--------------------AA-------------------------
+||aicu.cc
 ||livingatlas.arcgis.com
 ||basemaps.arcgis.com
 ||experience.arcgis.com
@@ -1461,6 +1469,7 @@ iipdigital.usembassy.gov
 !--boxun.azurewebsites.net doesn't exist.
 ||boxun*.azurewebsites.net
 !--------------------BB-------------------------
+||buygpt.pro
 ||boylove.cc
 ||blue-plus.net
 ||briarproject.org
@@ -1543,6 +1552,7 @@ iipdigital.usembassy.gov
 ||bigjapanesesex.com
 ||bignews.org
 ||bild.de
+||bilibili.tv
 |http://biliworld.com
 |http://bit.do
 |http://bit.ly
@@ -1606,6 +1616,7 @@ iipdigital.usembassy.gov
 ||brookings.edu
 ||brutaltgp.com
 ||bsky.app
+||bsky.chat
 ||bsky.network
 ||bsky.social
 ||bt95.com
@@ -1630,6 +1641,11 @@ iipdigital.usembassy.gov
 ||bwh1.net
 ||bypasscensorship.org
 !--------------------CC-------------------------
+||cohere.com
+||cnyes.com
+||cmoney.tw
+||cmmedia.com.tw
+||console.typesafe.ai
 ||cangku.moe
 ||chineseposters.net
 ||ctee.com.tw
@@ -1874,6 +1890,8 @@ iipdigital.usembassy.gov
 ||mike.cz.cc
 ||nic.cz.cc
 !--------------------DD-------------------------
+||danmakus.com
+||duck.ai
 ||dh.net
 ||divdyn.com
 ||data18.com
@@ -1998,6 +2016,8 @@ iipdigital.usembassy.gov
 ||dynawebinc.com
 ||dysfz.cc
 !--------------------EE-------------------------
+||e-info.org.tw
+||movie.eroterest.net
 ||edigest.hk
 ||app.element.io
 ||economist.com
@@ -2235,6 +2255,8 @@ iipdigital.usembassy.gov
 ||fxcm-chinese.com
 ||f95zone.to
 !--------------------GG-------------------------
+||greenbean.media
+||gamma.app
 ||c.go-mpulse.net
 ||getmonero.org
 ||gate.com
@@ -2259,7 +2281,6 @@ iipdigital.usembassy.gov
 ||gabocorp.com
 ||gagaoolala.com
 ||galenwu.com
-||game735.com
 |http://wiki.gamerp.jp
 ||gamer.com.tw
 ||gamez.com.tw
@@ -2376,6 +2397,9 @@ iipdigital.usembassy.gov
 ||gunsamerica.com
 |http://gvlib.com
 !--------------------HH-------------------------
+||hkfeature.com
+||hkcourtnews.com
+||hkcitycreation.com
 ||hentaiclub.net
 ||hanimeone.me
 ||hanime1.com
@@ -2637,6 +2661,7 @@ iipdigital.usembassy.gov
 ||iyouport.com
 ||iyouport.org
 !--------------------JJ-------------------------
+||ga.jspm.io
 ||javchu.com
 ||jkforum.net
 ||javfree.me
@@ -2688,6 +2713,7 @@ iipdigital.usembassy.gov
 ||juziyue.com
 ||cdn.jwplayer.com
 !--------------------KK-------------------------
+||kimootoko.net
 ||kards.com
 ||kfor.com
 ||kathmandupost.com
@@ -2742,6 +2768,8 @@ iipdigital.usembassy.gov
 ||kzaobao.com
 ||kzeng.info
 !--------------------LL-------------------------
+||limedia.tw
+||lifesitenews.com
 ||linux.sb
 ||level-plus.net
 ||libgen.is
@@ -2833,6 +2861,10 @@ iipdigital.usembassy.gov
 ||lzmtnews.org
 ||leonardo.ai
 !--------------------MM-------------------------
+||my-formosa.com.tw
+||moneynet.com.tw
+||master-insight.com
+||minkch.com
 ||matichon.co.th
 ||moeli-desu.com
 ||muse.ai
@@ -3004,6 +3036,10 @@ iipdigital.usembassy.gov
 ||mypopescu.com
 ||myspacecdn.com
 !--------------------NN-------------------------
+||nextapple.com
+||njavtv.com
+||njav.tv
+||njav.com
 ||nationthailand.com
 ||note.com
 ||nthlink.com
@@ -3017,7 +3053,7 @@ iipdigital.usembassy.gov
 ||namu.wiki
 ||nirsoft.net
 ||naver.com
-||maven.neoforged.net
+||neoforged.net
 ||nftstorage.link
 ||newindianexpress.com
 ||news18.com
@@ -3189,6 +3225,9 @@ iipdigital.usembassy.gov
 ||ow.ly
 ||ozvoice.org
 !--------------------PP-------------------------
+||pulsehknews.com
+||passiontimes.hk
+||po-kaki-to.com
 ||perma.cc
 ||pcgamesn.com
 ||penguin.com.au
@@ -3379,6 +3418,7 @@ iipdigital.usembassy.gov
 ||pximg.net
 ||python.com.tw
 !--------------------QQ-------------------------
+||qgcmz.com
 ||qingse.one
 ||qobuz.com
 ||quakemachinex.com
@@ -3499,6 +3539,10 @@ iipdigital.usembassy.gov
 ||raphael.app
 ||rule34.us
 !--------------------SS-------------------------
+||spacedesk.net
+||singpao.com.hk
+||shanghainationalparty.com
+||soulogic.com
 ||sing-box.sagernet.org
 ||supjav.com
 ||api.shuaiapi.com
@@ -3743,6 +3787,14 @@ iipdigital.usembassy.gov
 ||syncback.com
 ||sotwe.com
 !--------------------TT-------------------------
+||thewitnesshk.com
+||thestar.com
+||thestandard.com.hk
+||theonlinecitizen.com
+||thecollectivehk.com
+||taiwantoday.tw
+||api.themoviedb.org
+||torrentleech.org
 ||taiav.com
 ||tryai.dev
 ||theintercept.com
@@ -4197,6 +4249,8 @@ iipdigital.usembassy.gov
 ||vrporn.com
 ||vtunnel.com
 !--------------------WW-------------------------
+||waifulabs.com
+||womany.net
 ||wallhaven.cc
 ||wtfpass.com
 ||write.as
@@ -4388,6 +4442,8 @@ iipdigital.usembassy.gov
 ||xxxx.com.au
 |http://xxxymovies.com
 !--------------------YY-------------------------
+||mc.yandex.ru
+||youversionapi.com
 ||yfsp.tv
 ||youmind.com
 ||yangzhi.org
@@ -4442,6 +4498,7 @@ iipdigital.usembassy.gov
 ||yysub.net
 ||yzzk.com
 !--------------------ZZ-------------------------
+||zozovideo.com
 ||zenmux.ai
 ||zhangzhehan.net
 ||zaochenbao.com
