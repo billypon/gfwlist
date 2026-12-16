@@ -1,9 +1,9 @@
 # [AutoProxy 0.2.9]
-# Checksum: qDaUJaBOcXYDTR8qTyGVcg
+# Checksum: e/6HPC4OKLtBxpZcFXsHmA
 # Expires: 6h
 # Title: GFWList4LL
 # GFWList with EVERYTHING included
-# Last Modified: Wed, 20 May 2026 11:41:53 +0000
+# Last Modified: Wed, 16 Dec 2026 14:28:11 +0000
 #
 # HomePage: https://github.com/gfwlist/gfwlist
 # License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
