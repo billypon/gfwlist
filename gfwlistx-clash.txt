@@ -1,9 +1,9 @@
 # [AutoProxy 0.2.9]
-# Checksum: e/6HPC4OKLtBxpZcFXsHmA
+# Checksum: od91tBOMKV0rzS/zASugZg
 # Expires: 6h
 # Title: GFWList4LL
 # GFWList with EVERYTHING included
-# Last Modified: Wed, 16 Dec 2026 14:28:11 +0000
+# Last Modified: Fri, 18 Dec 2026 03:35:17 +0000
 #
 # HomePage: https://github.com/gfwlist/gfwlist
 # License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -2817,6 +2817,7 @@ DOMAIN,lyfhk.net,PROXY
 DOMAIN-SUFFIX,lzjscript.com,PROXY
 DOMAIN-SUFFIX,lzmtnews.org,PROXY
 DOMAIN-SUFFIX,leonardo.ai,PROXY
+DOMAIN-SUFFIX,mobilism.org,PROXY
 DOMAIN-SUFFIX,my-formosa.com.tw,PROXY
 DOMAIN-SUFFIX,moneynet.com.tw,PROXY
 DOMAIN-SUFFIX,master-insight.com,PROXY
