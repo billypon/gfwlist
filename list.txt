@@ -2016,6 +2016,7 @@ iipdigital.usembassy.gov
 ||dynawebinc.com
 ||dysfz.cc
 !--------------------EE-------------------------
+||ehgt.org
 ||e-info.org.tw
 ||movie.eroterest.net
 ||edigest.hk
@@ -2536,6 +2537,7 @@ iipdigital.usembassy.gov
 ||hypothes.is
 ||ebook.hyread.com.tw
 !--------------------II-------------------------
+||itsacg.com
 ||ipac.global
 ||infosec.exchange
 ||investing.com
@@ -3037,6 +3039,7 @@ iipdigital.usembassy.gov
 ||mypopescu.com
 ||myspacecdn.com
 !--------------------NN-------------------------
+||nhentai.com
 ||nextapple.com
 ||njavtv.com
 ||njav.tv
@@ -3830,7 +3833,6 @@ iipdigital.usembassy.gov
 ||token.im
 ||tokenlon.im
 ||tokenplus.app
-@@||*.tokenplus.app
 ||tardigrade.io
 ||torrentgalaxy.to
 ||tomp3.cc
